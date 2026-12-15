@@ -1,6 +1,8 @@
 .venv/
 __pycache__/
 .pytest_cache/
-data/processed/
-models/
-reports/
+# Large intermediate files are rebuilt by run_pipeline.py.
+# The app only needs the model, reports, player snapshot and head-to-head table, so those are committed.
+data/processed/train.csv
+data/processed/test.csv
+data/processed/holdout.csv

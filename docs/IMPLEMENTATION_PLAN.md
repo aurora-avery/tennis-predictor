@@ -19,5 +19,5 @@ This is the single source of truth for the project. It follows the webinar's **p
 ## Decisions
 * **Split:** chronological by date, never random (a random split would leak the future).
 * **Missing data:** ranks and points ≤ 0 mean missing; those rows are dropped after history is computed, so early matches still count toward form.
-* **Model:** RandomForest(300 trees, max_depth 12, min_samples_leaf 20). It's robust, needs little tuning, and handles unscaled mixed features.
+* **Model:** RandomForest(200 trees, max_depth 12, min_samples_leaf 30). It's robust, needs little tuning, and handles unscaled mixed features.
 * **Metric:** accuracy, plus ROC AUC, log loss and Brier score, always shown next to the higher-rank baseline.

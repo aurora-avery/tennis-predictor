@@ -18,12 +18,12 @@ from .features import FEATURE_COLUMNS, xy
 
 
 def importance_table(model, test_df: pd.DataFrame, n_repeats: int = 5,
-                     sample: int = 8000) -> pd.DataFrame:
+                     sample: int = 5000) -> pd.DataFrame:
     if len(test_df) > sample:
         test_df = test_df.sample(sample, random_state=C.RANDOM_STATE)
     X, y = xy(test_df)
     perm = permutation_importance(model, X, y, n_repeats=n_repeats, scoring="accuracy",
-                                  random_state=C.RANDOM_STATE, n_jobs=-1)
+                                  random_state=C.RANDOM_STATE, n_jobs=1)
     table = pd.DataFrame({
         "feature": FEATURE_COLUMNS,
         "builtin_importance": model.feature_importances_,

@@ -48,6 +48,6 @@ Try logistic regression or gradient boosting on the same chronological split. Ad
 ## Deploy on Streamlit Community Cloud
 1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
 2. Click **Create app**, choose this repo, branch `main`, main file `app.py`, and deploy.
-3. On first launch the app trains its model from `data/atp_tennis.csv` (about a minute), then caches it.
+3. The trained model (`models/random_forest.joblib`) is committed, so the app starts in seconds and stays within the free tier's memory limit. If the model is ever missing, the app trains one from `data/atp_tennis.csv` on first launch.
 
-To refresh the data later, replace `data/atp_tennis.csv` with a newer Kaggle download and push. The app retrains on its next restart.
+To refresh the data, replace `data/atp_tennis.csv` with a newer Kaggle download, run `python run_pipeline.py` locally, and push the updated `models/`, `reports/` and `data/processed/` files. The model is saved with scikit-learn 1.10.0, which `requirements.txt` pins. If you change that version, retrain before pushing.

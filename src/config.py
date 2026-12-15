@@ -61,9 +61,9 @@ PRIOR_MATCHES = 5         # Bayesian smoothing toward 50% for players with few m
 
 RANDOM_STATE = 42
 RF_PARAMS = dict(
-    n_estimators=300,
+    n_estimators=200,
     max_depth=12,
-    min_samples_leaf=20,
+    min_samples_leaf=30,
     max_features="sqrt",
     n_jobs=-1,
     random_state=RANDOM_STATE,

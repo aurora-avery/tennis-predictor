@@ -1,0 +1,26 @@
+{
+  "train": {
+    "n": 37124,
+    "accuracy": 0.7145,
+    "baseline_higher_rank_accuracy": 0.6638,
+    "roc_auc": 0.7951,
+    "log_loss": 0.5488,
+    "brier": 0.1859
+  },
+  "test": {
+    "n": 6178,
+    "accuracy": 0.6442,
+    "baseline_higher_rank_accuracy": 0.6355,
+    "roc_auc": 0.7116,
+    "log_loss": 0.6171,
+    "brier": 0.2151
+  },
+  "holdout": {
+    "n": 10145,
+    "accuracy": 0.6505,
+    "baseline_higher_rank_accuracy": 0.642,
+    "roc_auc": 0.7143,
+    "log_loss": 0.6164,
+    "brier": 0.2147
+  }
+}
