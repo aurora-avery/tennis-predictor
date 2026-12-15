@@ -1,5 +1,9 @@
 # 🎾 Tennis Match Predictor
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tennis-predictor-app.streamlit.app)
+
+**▶ Try the live app: [tennis-predictor-app.streamlit.app](https://tennis-predictor-app.streamlit.app)**. Pick any two ATP players, a surface and a round, and see each player's chance of winning.
+
 A rebuild of the project from the IBM SkillsBuild webinar *From Tennis Data to AI Predictions: A Hands-on Lab with IBM Bob*.
 It's a simple **Likelihood to Win** model, based on the feature IBM runs at Wimbledon and the US Open. A Random Forest trained on ATP match history predicts who wins, and a Streamlit app wraps it.
 
